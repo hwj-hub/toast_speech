@@ -1750,7 +1750,7 @@ function renderDic() {
     else if (f === '구호') { if (!/^(구호|숫자|인사말)$/.test(t.fmt)) return false; }
     else if (f !== 'all' && t.fmt !== f) return false;
     if (!q) return true;
-    return (t.w + ' ' + t.m + ' ' + t.c + ' ' + t.r).toLowerCase().indexOf(q) >= 0;
+    return (t.w + ' ' + t.m + ' ' + t.c + ' ' + t.r + ' ' + (t.note || '')).toLowerCase().indexOf(q) >= 0;
   });
   $('dicN').textContent = items.length + '개';
   if (!items.length) {
